@@ -97,6 +97,7 @@
 
 Список адресов для обхода можно расширить, добавляя их в:
 - [`list-general.txt`](./lists/list-general.txt) для доменов (поддомены автоматически учитываются)
+- [`list-google.txt`](./lists/list-google.txt) для доменов компании Google (с обновления 1.4 используется во всех general)
 - [`list-exclude.txt`](./lists/list-exclude.txt) для исключения доменов (например, если айпи сети указан в `ipset-all.txt`, но конкретный домен из этой сети не надо фильтровать)
 - [`ipset-all.txt`](./lists/ipset-all.txt) для IP и подсетей
 - [`ipset-exclude.txt`](./lists/ipset-exclude.txt) для исключения IP и подсетей
