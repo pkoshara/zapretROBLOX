@@ -1,6 +1,6 @@
 <div align="center">
 
-# <a href="https://github.com/Flowseal/">pkoshara</a><a href="https://github.com/pkoshara/zapretROBLOX">/zapretROBLOX</a> <img src="https://s3.radikal.cloud/2025/12/16/i-3071b0a0c898e3373.webp" height=28 />
+# <a href="https://github.com/pkoshara/">pkoshara</a><a href="https://github.com/pkoshara/zapretROBLOX">/zapretROBLOX</a> <img src="https://s3.radikal.cloud/2025/12/16/i-3071b0a0c898e3373.webp" height=28 />
 
 Альтернатива https://github.com/Flowseal/zapret-discord-youtube  (с добавлением своих доменов)
 
@@ -11,6 +11,7 @@
 > ### ВНИМАНИЕ
 > Я не хотел оскорбить или украть zapret-discord-yotube, я просто его модицировал и улучшил, я уважаю создателя zapret-discord-youtube.
 > Также у меня есть FunPay, так что если вы пришли с гайда, то это моя прога.
+> Если прога не работает, то купите пожалуйста <a href="https://t.me/starpubvpnbot">мой впн</a>🙏
 
 > [!WARNING]
 >
